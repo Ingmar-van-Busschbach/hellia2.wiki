@@ -1,5 +1,7 @@
 # Moveable blocks
-With moveable blocks we can make the game more 3d where you have to push blocks to make bridges, form walkways and block different kinds of other mechanics
+
+With moveable blocks we can make the game more 3d where you have to push blocks to make bridges,
+form walkways and block different kinds of other mechanics
 
 # Meltable blocks
 Meltable blocks are used with the lightning system, there are some light rays in the game that are able to melt ice, use it to free your path. But be warned you don't wanna melt all the ice as some need to be used later.
