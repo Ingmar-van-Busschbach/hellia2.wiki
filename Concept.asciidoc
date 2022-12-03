@@ -11,8 +11,11 @@ Holes can be used to block the players path. The can be filled by moveable block
 
 # Light system
 * Light emitter, emits light in a certain direction
-* Light splitter/redirector, splits or redirect light in different directions
+* Light splitter/redirector, splits or redirect light in different directions. Either moveable or rotateable.
 * Light receiver, receives light and does some logic such as opening doors
+
+# Climbables
+The player can climb up and down this block.
 
 # Souls of the damned
 The souls of the damned are there to help you in your yourney trough niflheim. The provide tips and explain new mechanics that can be introduced later in the game.
