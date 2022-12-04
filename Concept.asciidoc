@@ -17,5 +17,8 @@ Holes can be used to block the players path. The can be filled by moveable block
 # Climbables
 The player can climb up and down this block.
 
+# Pressure plate.
+When a block is pushed on top of this block... it will activate and call certain events. Such as opening a door
+
 # Souls of the damned
 The souls of the damned are there to help you in your yourney trough niflheim. The provide tips and explain new mechanics that can be introduced later in the game.
